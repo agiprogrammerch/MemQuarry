@@ -1,0 +1,36 @@
+# Build artifacts
+*.o
+*.ko
+*.mod.c
+*.mod.o
+*.mod
+Module.symvers
+modules.order
+*.cmd
+.tmp_versions/
+*.symvers
+*.markers
+
+# Kernel module build output
+memquarry-*.ko
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Reports and outputs (generated at runtime)
+reports/
+symbols/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
